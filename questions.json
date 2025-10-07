@@ -1,0 +1,52 @@
+[
+    {
+        "Question": "What is the capital of France?",
+        "Answers": ["Berlin", "Paris"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "Which planet is known as the Red Planet?",
+        "Answers": ["Mars", "Venus"],
+        "CorrectIndex": 0
+    },
+    {
+        "Question": "What is the largest mammal in the world?",
+        "Answers": ["Elephant", "Blue Whale"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "Who wrote 'Romeo and Juliet'?",
+        "Answers": ["Charles Dickens", "William Shakespeare"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "What is the chemical symbol for water?",
+        "Answers": ["CO2", "H2O"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "Which continent is the Sahara Desert located on?",
+        "Answers": ["Asia", "Africa"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "What is the process by which plants make their food?",
+        "Answers": ["Respiration", "Photosynthesis"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "Who painted the Mona Lisa?",
+        "Answers": ["Leonardo da Vinci", "Pablo Picasso"],
+        "CorrectIndex": 0
+    },
+    {
+        "Question": "What is the smallest prime number?",
+        "Answers": ["1", "2"],
+        "CorrectIndex": 1
+    },
+    {
+        "Question": "Which ocean is the largest?",
+        "Answers": ["Atlantic Ocean", "Pacific Ocean"],
+        "CorrectIndex": 1
+    }
+]
