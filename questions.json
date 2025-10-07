@@ -1,52 +1,282 @@
 [
-    {
-        "Question": "What is the capital of France?",
-        "Answers": ["Berlin", "Paris"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "Which planet is known as the Red Planet?",
-        "Answers": ["Mars", "Venus"],
-        "CorrectIndex": 0
-    },
-    {
-        "Question": "What is the largest mammal in the world?",
-        "Answers": ["Elephant", "Blue Whale"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "Who wrote 'Romeo and Juliet'?",
-        "Answers": ["Charles Dickens", "William Shakespeare"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "What is the chemical symbol for water?",
-        "Answers": ["CO2", "H2O"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "Which continent is the Sahara Desert located on?",
-        "Answers": ["Asia", "Africa"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "What is the process by which plants make their food?",
-        "Answers": ["Respiration", "Photosynthesis"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "Who painted the Mona Lisa?",
-        "Answers": ["Leonardo da Vinci", "Pablo Picasso"],
-        "CorrectIndex": 0
-    },
-    {
-        "Question": "What is the smallest prime number?",
-        "Answers": ["1", "2"],
-        "CorrectIndex": 1
-    },
-    {
-        "Question": "Which ocean is the largest?",
-        "Answers": ["Atlantic Ocean", "Pacific Ocean"],
-        "CorrectIndex": 1
-    }
+  {
+    "Question": "What is the capital of France?",
+    "Answers": ["Berlin", "Paris"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which planet is known as the Red Planet?",
+    "Answers": ["Mars", "Venus"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the largest mammal in the world?",
+    "Answers": ["Elephant", "Blue Whale"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Who wrote 'Romeo and Juliet'?",
+    "Answers": ["Charles Dickens", "William Shakespeare"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "What is the chemical symbol for water?",
+    "Answers": ["CO2", "H2O"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which continent is the Sahara Desert located on?",
+    "Answers": ["Asia", "Africa"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "What is the process by which plants make their food?",
+    "Answers": ["Respiration", "Photosynthesis"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Who painted the Mona Lisa?",
+    "Answers": ["Leonardo da Vinci", "Pablo Picasso"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the smallest prime number?",
+    "Answers": ["1", "2"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which ocean is the largest?",
+    "Answers": ["Atlantic Ocean", "Pacific Ocean"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which gas do humans need to breathe?",
+    "Answers": ["Oxygen", "Carbon Dioxide"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which instrument has keys, pedals, and strings?",
+    "Answers": ["Piano", "Guitar"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "How many continents are there?",
+    "Answers": ["6", "7"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Who discovered gravity?",
+    "Answers": ["Isaac Newton", "Albert Einstein"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which planet is closest to the Sun?",
+    "Answers": ["Mercury", "Venus"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the freezing point of water?",
+    "Answers": ["0°C", "100°C"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which language is primarily spoken in Brazil?",
+    "Answers": ["Spanish", "Portuguese"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "What is H2O commonly called?",
+    "Answers": ["Salt", "Water"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which planet has rings?",
+    "Answers": ["Saturn", "Mars"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Who wrote '1984'?",
+    "Answers": ["George Orwell", "J.K. Rowling"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which country is famous for sushi?",
+    "Answers": ["Japan", "China"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What color do you get when you mix red and white?",
+    "Answers": ["Pink", "Purple"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the tallest mountain in the world?",
+    "Answers": ["Mount Everest", "K2"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which organ pumps blood?",
+    "Answers": ["Heart", "Lungs"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which ocean is off the California coast?",
+    "Answers": ["Pacific Ocean", "Atlantic Ocean"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which is a mammal?",
+    "Answers": ["Shark", "Dolphin"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Who painted 'Starry Night'?",
+    "Answers": ["Van Gogh", "Monet"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which element is used in pencils?",
+    "Answers": ["Graphite", "Lead"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which bird is known for mimicking sounds?",
+    "Answers": ["Parrot", "Sparrow"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the largest planet in the solar system?",
+    "Answers": ["Jupiter", "Saturn"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which country is known as the Land of the Rising Sun?",
+    "Answers": ["Japan", "China"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which is a primary color?",
+    "Answers": ["Green", "Blue"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which gas do plants release during photosynthesis?",
+    "Answers": ["Oxygen", "Carbon Dioxide"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the capital of Italy?",
+    "Answers": ["Rome", "Milan"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Who is known as the Father of Computers?",
+    "Answers": ["Charles Babbage", "Alan Turing"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which animal is known as man's best friend?",
+    "Answers": ["Cat", "Dog"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "What is the largest organ in the human body?",
+    "Answers": ["Skin", "Liver"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which metal is liquid at room temperature?",
+    "Answers": ["Mercury", "Gold"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the main gas in the air we breathe?",
+    "Answers": ["Nitrogen", "Oxygen"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which planet is known for its big red spot?",
+    "Answers": ["Jupiter", "Mars"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which country invented pizza?",
+    "Answers": ["Italy", "Greece"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Who discovered penicillin?",
+    "Answers": ["Alexander Fleming", "Marie Curie"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which instrument has strings?",
+    "Answers": ["Violin", "Trumpet"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is 5 + 7?",
+    "Answers": ["12", "13"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which is the fastest land animal?",
+    "Answers": ["Cheetah", "Lion"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which planet is known as the Morning Star?",
+    "Answers": ["Venus", "Mars"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the square root of 64?",
+    "Answers": ["6", "8"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Which country is home to kangaroos?",
+    "Answers": ["Australia", "New Zealand"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which gas do we exhale?",
+    "Answers": ["Oxygen", "Carbon Dioxide"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "What is the largest desert in the world?",
+    "Answers": ["Gobi", "Sahara"],
+    "CorrectIndex": 1
+  },
+  {
+    "Question": "Who wrote 'Harry Potter'?",
+    "Answers": ["J.K. Rowling", "Suzanne Collins"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which is a liquid at room temperature?",
+    "Answers": ["Water", "Iron"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which planet is farthest from the Sun?",
+    "Answers": ["Neptune", "Uranus"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "What is the chemical symbol for gold?",
+    "Answers": ["Au", "Ag"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which bird cannot fly?",
+    "Answers": ["Penguin", "Eagle"],
+    "CorrectIndex": 0
+  },
+  {
+    "Question": "Which element is needed for strong bones?",
+    "Answers": ["Calcium", "Iron"],
+    "CorrectIndex": 0
+  }
 ]
